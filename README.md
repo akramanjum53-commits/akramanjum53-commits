@@ -25,51 +25,58 @@
 <br/>
 
 <!-- About Me -->
+
 ## 👨‍💻 About Me
 
 <table>
 <tr>
-<td width="60%">
+<td width="65%" valign="middle">
 
-```yaml
-name: Akram Anjum
-location: Dhaka, Bangladesh 🇧🇩
-role: Aspiring AI / ML Engineer
+<h3>👋 Hi, I'm Akram Anjum</h3>
 
-education:
-  university: American International
-    University-Bangladesh (AIUB)
-  department: Computer Science & Engineering
-
-interests:
-  - Artificial Intelligence
-  - Machine Learning
-  - Deep Learning
-  - AI/ML Research
-  - Data Science
-
-currently:
-  - Working on AI/ML Research
-  - Learning Machine Learning
-  - Building Programming Projects
-
-goals:
-  - Become an AI/ML Engineer
-  - Publish Research Papers
-  - Build Real-world AI Solutions
-```
-
-</td>
-
-<td width="40%" align="center">
-
-<img src="./WhatsApp%20Image%202026-12-17%20at%202.10.18%20AM.jpeg" width="230" alt="Akram Anjum Profile Photo" />
+I'm a Computer Science and Engineering student passionate about Artificial Intelligence, Machine Learning, and developing intelligent solutions for real-world problems.
 
 <br/>
 
-<strong>Akram Anjum</strong>
+🎓 <b>Education:</b> CSE @ AIUB
 
-Aspiring AI / ML Engineer
+📍 <b>Location:</b> Dhaka, Bangladesh 🇧🇩
+
+🤖 <b>Career:</b> Aspiring AI / ML Engineer
+
+🔬 <b>Currently:</b> Working on AI/ML Research
+
+<h3>🧠 Research Interests</h3>
+
+- Artificial Intelligence
+- Machine Learning & Deep Learning
+- Data Science
+- AI/ML Research
+
+<h3>🎯 Career Goals</h3>
+
+- Publish impactful research papers
+- Develop real-world AI solutions
+- Grow as an AI/ML Engineer
+
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="./WhatsApp%20Image%202026-12-17%20at%202.10.18%20AM.jpeg" width="230" alt="Akram Anjum" />
+
+<h3>Akram Anjum</h3>
+
+<img src="https://img.shields.io/badge/AI%20%2F%20ML%20Engineer-6e40c9?style=for-the-badge" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/CSE%20Student-AIUB-8054C7?style=flat-square" />
+
+<br/><br/>
+
+<a href="https://www.linkedin.com/in/akram-anjum-44a1b4441/">
+<img src="https://img.shields.io/badge/Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </td>
 </tr>
