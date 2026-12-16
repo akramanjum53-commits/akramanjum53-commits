@@ -146,6 +146,17 @@ Aspiring AI / ML Engineer
 
 <br/>
 
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/akramanjum53-commits/akramanjum53-commits/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+
+</div>
+
+<br/>
+
+
 
 <!-- Current Focus -->
 ## 🎯 Current Focus
