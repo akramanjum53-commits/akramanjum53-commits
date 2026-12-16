@@ -1,72 +1,202 @@
-&#x20;\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:171329,50:54349A,100:9465D9&height=190&section=header&text=Akram%20Anjum&fontSize=48&fontColor=FFFFFF&fontAlignY=40&desc=Aspiring%20AI%20%2F%20ML%20Engineer&descSize=17&descAlignY=65&descColor=E8DFFF](https://capsule-render.vercel.app/api?type=rect\&color=0:171329,50:54349A,100:9465D9\&height=190\&section=header\&text=Akram%20Anjum\&fontSize=48\&fontColor=FFFFFF\&fontAlignY=40\&desc=Aspiring%20AI%20%2F%20ML%20Engineer\&descSize=17\&descAlignY=65\&descColor=E8DFFF)" width="100%" />
-\</p>
 
-\<h2 align="center">👋 Hi, I'm Akram Anjum\</h2>
+<div align="center">
 
-\<p align="center">
-&#x20; \<strong>🤖 Aspiring AI / ML Engineer\</strong>
-\</p>
+<!-- Header -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:6e40c9,100:a371f7&height=200&section=header&text=Akram%20Anjum&fontSize=48&fontColor=fff&animation=fadeIn&fontAlignY=35&desc=Aspiring%20AI%20%2F%20ML%20Engineer%20from%20Bangladesh&descAlignY=55&descSize=18" />
 
-\<p align="center">
-&#x20; CSE Student @ American International University-Bangladesh (AIUB)
-\</p>
+<!-- Typing Animation -->
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A371F7&center=true&vCenter=true&multiline=true&repeat=true&width=650&height=100&lines=Aspiring+AI+%2F+ML+Engineer;CSE+Student+%40+AIUB;Learning+%7C+Researching+%7C+Building" />
+</a>
 
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=akramanjum53-commits&label=PROFILE%20VIEWS&color=8054C7&style=for-the-badge](https://komarev.com/ghpvc/?username=akramanjum53-commits\&label=PROFILE%20VIEWS\&color=8054C7\&style=for-the-badge)" />
-\</p>
+<br/>
 
----
+<!-- Profile Badges -->
+<img src="https://komarev.com/ghpvc/?username=akramanjum53-commits&style=for-the-badge&color=6e40c9&labelColor=0d1117&label=PROFILE+VIEWS" />
 
+<a href="https://github.com/akramanjum53-commits?tab=followers">
+<img src="https://img.shields.io/github/followers/akramanjum53-commits?style=for-the-badge&color=a371f7&labelColor=0d1117&logo=github" />
+</a>
+
+</div>
+
+<br/>
+
+<!-- About Me -->
 ## 👨‍💻 About Me
 
-- 🎓 CSE Student at American International University-Bangladesh (AIUB).
-- 📍 Location: Dhaka, Bangladesh.
-- 🤖 Aspiring AI / ML Engineer.
-- 🧠 Interested in Artificial Intelligence.
-- 📊 Passionate about Machine Learning and Deep Learning.
-- 🔬 Interested in AI/ML Research and Data Science.
+<table>
+<tr>
+<td width="60%">
 
-## 🚀 Currently Working On
+```yaml
+name: Akram Anjum
+location: Dhaka, Bangladesh 🇧🇩
+role: Aspiring AI / ML Engineer
 
-- AI/ML Research Paper.
-- Machine Learning Projects.
-- Exploring Deep Learning.
-- Improving Python and Programming Skills.
+education:
+  university: American International
+    University-Bangladesh (AIUB)
+  department: Computer Science & Engineering
 
-## 🧠 Areas of Interest
+interests:
+  - Artificial Intelligence
+  - Machine Learning
+  - Deep Learning
+  - AI/ML Research
+  - Data Science
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Artificial%20Intelligence-6A5ACD?style=for-the-badge](https://img.shields.io/badge/Artificial%20Intelligence-6A5ACD?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Machine%20Learning-8054C7?style=for-the-badge](https://img.shields.io/badge/Machine%20Learning-8054C7?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Deep%20Learning-493080?style=for-the-badge](https://img.shields.io/badge/Deep%20Learning-493080?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Data%20Science-654EA3?style=for-the-badge](https://img.shields.io/badge/Data%20Science-654EA3?style=for-the-badge)" />
-\</p>
+currently:
+  - Working on AI/ML Research
+  - Learning Machine Learning
+  - Building Programming Projects
 
-## 🛠️ Technologies & Tools
+goals:
+  - Become an AI/ML Engineer
+  - Publish Research Papers
+  - Build Real-world AI Solutions
+```
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=python,java,c,cpp,html,css,js,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,java,c,cpp,html,css,js,git,github,vscode\&theme=dark)" /> \</p>
+</td>
 
+<td width="40%" align="center">
+
+<img src="./WhatsApp%20Image%202026-12-17%20at%202.10.18%20AM.jpeg" width="230" alt="Akram Anjum Profile Photo" />
+
+<br/>
+
+<strong>Akram Anjum</strong>
+
+Aspiring AI / ML Engineer
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+<!-- Tech Stack -->
+## 🛠️ Tech Stack
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,c,cpp,java" />
+
+### AI / ML Interests
+
+<img src="https://img.shields.io/badge/Artificial%20Intelligence-6A5ACD?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Machine%20Learning-8054C7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Deep%20Learning-493080?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Data%20Science-654EA3?style=for-the-badge" />
+
+### Web Technologies
+
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+
+</div>
+
+<br/>
+
+<!-- Research -->
+## 🔬 Research & Publications
+
+```text
+📝 AI/ML Research Paper ............... In Progress
+📚 Future Publications ................ Coming Soon
+🤖 Exploring Machine Learning .......... Learning
+```
+
+<br/>
+
+<!-- Projects -->
 ## 🚀 Featured Projects
 
-- ☕ [Coffee Shop Management System](https://github.com/akramanjum53-commits/fall-26-27-coffee-shop-management-system)
-- 🚁 [Autonomous Drone Rescue Mission](https://github.com/akramanjum53-commits/Autonomous-Drone-Rescue-Mission)
-- 🌐 [Web Technology Project](https://github.com/akramanjum53-commits/fall-26-27-wbt)
-- 💻 [Software Project](https://github.com/akramanjum53-commits/Software-project)
-- 📚 [Software Project 1](https://github.com/akramanjum53-commits/Software-project-1)
+<div align="center">
 
-## 📊 GitHub Statistics
+| Project | Description |
+|:---|:---|
+| ☕ [Coffee Shop Management System](https://github.com/akramanjum53-commits/fall-26-27-coffee-shop-management-system) | Coffee shop management project |
+| 🚁 [Autonomous Drone Rescue Mission](https://github.com/akramanjum53-commits/Autonomous-Drone-Rescue-Mission) | Autonomous drone rescue project |
+| 🌐 [Web Technology Project](https://github.com/akramanjum53-commits/fall-26-27-wbt) | Web development project |
+| 💻 [Software Project](https://github.com/akramanjum53-commits/Software-project) | Software development project |
+| 📚 [Software Project 1](https://github.com/akramanjum53-commits/Software-project-1) | Academic software project |
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=akramanjum53-commits&show_icons=true&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api?username=akramanjum53-commits\&show_icons=true\&theme=midnight-purple\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akramanjum53-commits&layout=compact&theme=midnight-purple&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akramanjum53-commits\&layout=compact\&theme=midnight-purple\&hide_border=true)" /> \</p>
+</div>
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=akramanjum53-commits&theme=midnight-purple&hide_border=true](https://streak-stats.demolab.com?user=akramanjum53-commits\&theme=midnight-purple\&hide_border=true)" /> \</p>
+<br/>
 
+<!-- GitHub Analytics -->
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=akramanjum53-commits&custom_title=Contribution%20Graph&bg_color=0d1117&color=a371f7&line=6e40c9&point=f0883e&area=true&hide_border=true" />
+
+<br/><br/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=akramanjum53-commits&show_icons=true&theme=midnight-purple&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akramanjum53-commits&layout=compact&theme=midnight-purple&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=akramanjum53-commits&theme=midnight-purple&hide_border=true" />
+
+</div>
+
+<br/>
+
+<!-- Current Focus -->
+## 🎯 Current Focus
+
+```python
+class AkramAnjum:
+
+    def __init__(self):
+        self.name = "Akram Anjum"
+        self.role = "Aspiring AI/ML Engineer"
+        self.university = "AIUB"
+        self.location = "Dhaka, Bangladesh"
+
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Deep Learning",
+            "AI/ML Research",
+            "Data Science"
+        ]
+
+        self.goal = "Build intelligent real-world solutions"
+
+    def say_hi(self):
+        print("Let's build something amazing!")
+
+```
+
+<br/>
+
+<!-- Connect -->
 ## 🤝 Connect With Me
 
-\<p align="center">   \<a href="[https://github.com/akramanjum53-commits](https://github.com/akramanjum53-commits)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+<div align="center">
 
----
+<a href="https://github.com/akramanjum53-commits">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
 
-\<h3 align="center">✨ Learning • Researching • Building ✨\</h3>
+</div>
 
-\<p align="center">Thanks for visiting my profile!\</p>
+<br/>
+
+<!-- Footer -->
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:a371f7,50:6e40c9,100:0d1117&height=120&section=footer&text=Thanks%20for%20visiting!%20⭐&fontSize=22&fontColor=fff&animation=fadeIn&fontAlignY=70" />
+
+</div>
