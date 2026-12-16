@@ -124,25 +124,28 @@ Aspiring AI / ML Engineer
 <br/>
 
 <!-- GitHub Analytics -->
+
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=akramanjum53-commits&custom_title=Contribution%20Graph&bg_color=0d1117&color=a371f7&line=6e40c9&point=f0883e&area=true&hide_border=true" />
 
-<br/><br/>
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=akramanjum53-commits&show_icons=true&theme=midnight-purple&hide_border=true" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=akramanjum53-commits&theme=github_dark" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=akramanjum53-commits&theme=github_dark" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akramanjum53-commits&layout=compact&theme=midnight-purple&hide_border=true" />
+<br/>
 
-<br/><br/>
+<img width="80%" src="https://streak-stats.demolab.com?user=akramanjum53-commits&theme=github-dark-blue&hide_border=true&background=0d1117&ring=a371f7&fire=f0883e&currStreakLabel=a371f7" />
 
-<img src="https://streak-stats.demolab.com?user=akramanjum53-commits&theme=midnight-purple&hide_border=true" />
+<br/>
+
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=akramanjum53-commits&theme=github_dark" />
 
 </div>
 
 <br/>
+
 
 <!-- Current Focus -->
 ## 🎯 Current Focus
