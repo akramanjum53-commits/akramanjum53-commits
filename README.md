@@ -17,7 +17,9 @@
 <a href="https://github.com/akramanjum53-commits?tab=followers">
 <img src="https://img.shields.io/github/followers/akramanjum53-commits?style=for-the-badge&color=a371f7&labelColor=0d1117&logo=github" />
 </a>
-
+<a href="https://www.linkedin.com/in/akram-anjum-44a1b4441/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 </div>
 
 <br/>
