@@ -77,33 +77,23 @@ Aspiring AI / ML Engineer
 
 <br/>
 
-<!-- Tech Stack -->
+
 ## 🛠️ Tech Stack
 
 <div align="center">
 
-### Programming Languages
-
-<img src="https://skillicons.dev/icons?i=python,c,cpp,java" />
-
-### AI / ML Interests
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-6A5ACD?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Machine%20Learning-8054C7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Deep%20Learning-493080?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Data%20Science-654EA3?style=for-the-badge" />
-
-### Web Technologies
-
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-
-### Tools
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+| Category | Technologies |
+| :--- | :--- |
+| **Programming Languages** | ![Languages](https://skillicons.dev/icons?i=python,c,cpp,java) |
+| **AI/ML Learning** | ![AI Tools](https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch) |
+| **Data Science Learning** | ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square) |
+| **Web Technologies** | ![Web](https://skillicons.dev/icons?i=html,css,js) |
+| **Development Tools** | ![Tools](https://skillicons.dev/icons?i=git,github,vscode) |
 
 </div>
 
 <br/>
+
 
 <!-- Research -->
 ## 🔬 Research & Publications
